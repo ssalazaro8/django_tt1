@@ -1,0 +1,32 @@
+# Entorno virtual
+
+venv/
+env/
+
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+
+db.sqlite3
+*.log
+
+# Archivos de sistema
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# Archivos temporales
+
+*.swp
+*.tmp
+
+
